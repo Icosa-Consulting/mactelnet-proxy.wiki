@@ -25,9 +25,9 @@ talking SSH inbound and UDP/20561 outbound.
 
 ## Other docs
 
-- [README](https://github.com/Icosa-Consulting/mactelnet-proxy/blob/main/README.md)
+- [README](https://github.com/icosa-consulting/mactelnet-proxy/blob/main/README.md)
   — operator-focused install / configure / run.
-- [CHANGELOG](https://github.com/Icosa-Consulting/mactelnet-proxy/blob/main/docs/CHANGELOG.md)
+- [CHANGELOG](https://github.com/icosa-consulting/mactelnet-proxy/blob/main/docs/CHANGELOG.md)
   — what shipped in each release.
-- [debian/changelog](https://github.com/Icosa-Consulting/mactelnet-proxy/blob/main/debian/changelog)
+- [debian/changelog](https://github.com/icosa-consulting/mactelnet-proxy/blob/main/debian/changelog)
   — per-tag summaries with the Debian-package perspective.

@@ -8,6 +8,6 @@
 
 ---
 
-- [Repo](https://github.com/Icosa-Consulting/mactelnet-proxy)
-- [Releases](https://github.com/Icosa-Consulting/mactelnet-proxy/releases)
-- [Issues](https://github.com/Icosa-Consulting/mactelnet-proxy/issues)
+- [Repo](https://github.com/icosa-consulting/mactelnet-proxy)
+- [Releases](https://github.com/icosa-consulting/mactelnet-proxy/releases)
+- [Issues](https://github.com/icosa-consulting/mactelnet-proxy/issues)
